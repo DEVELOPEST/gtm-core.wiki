@@ -1,1 +1,3 @@
-Welcome to the gtm-enhanced wiki!
+# This is source of GTM-Enhanced documentation
+
+## Installation guides can be found [here](./Installation)
