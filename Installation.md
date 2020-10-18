@@ -1,4 +1,9 @@
-# Linux
+# Linux - Debian
+GTM debian package can be downloaded from [here](https://github.com/kilpkonn/gtm-enhanced/releases) _(Releases)_   
+_Download gtm-debian_    
+Install debian package as alwayas _(GUI double click and `apt install [filename]` should both work)_
+
+# Linux - Generic
 
 #### Download GTM executable
 GTM executable can be downloaded from [here](https://github.com/kilpkonn/gtm-enhanced/releases) _(Releases)_   
@@ -6,8 +11,17 @@ _Download gtm-linux_
 
 #### Extract GTM
 Extract downloaded zip to `/usr/local/bin/`  
+Add run permissions `chmod +x /usr/local/bin/gtm`
 
-# Windows
+# Windows - Installer
+
+#### Download GTM installer
+GTM installer can be downloaded from [here](https://github.com/kilpkonn/gtm-enhanced/releases) _(Releases)_  
+_Download gtm-windows-installer_  
+Run installer  
+_Enjoy!_
+
+# Windows - Manual
 
 #### Download GTM executable
 GTM executable can be downloaded from [here](https://github.com/kilpkonn/gtm-enhanced/releases) _(Releases)_  
@@ -34,3 +48,4 @@ _Download gtm-macOS_
 
 #### Extract GTM
 Extract downloaded zip to `/usr/local/bin/`  
+Add run permissions `chmod +x /usr/local/bin/gtm`
