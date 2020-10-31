@@ -1,7 +1,7 @@
 # Linux - Debian
 GTM debian package can be downloaded from [here](https://github.com/kilpkonn/gtm-enhanced/releases) _(Releases)_   
-_Download gtm-debian_    
-Install debian package as alwayas _(GUI double click and `apt install [filename]` should both work)_
+_Download gtm .deb package_    
+Install debian package as alwayas _(GUI double click or `apt install [filename]` should both work)_
 
 # Linux - Generic
 
@@ -17,7 +17,7 @@ Add run permissions `chmod +x /usr/local/bin/gtm`
 
 #### Download GTM installer
 GTM installer can be downloaded from [here](https://github.com/kilpkonn/gtm-enhanced/releases) _(Releases)_  
-_Download gtm-windows-installer_  
+_Download gtm .msi installer_  
 Run installer  
 _Enjoy!_
 
