@@ -1,7 +1,7 @@
 # Linux - Debian
 GTM debian package can be downloaded from [here](https://github.com/kilpkonn/gtm-enhanced/releases) _(Releases)_   
 _Download gtm .deb package_    
-Install debian package as alwayas _(GUI double click or `apt install [filename]` should both work)_
+Install debian package as alwayas _(GUI double click or `apt install [filename]` should both work)_  
 _You might have to install`ssh2 with `apt install libssh2-1-dev` manually if not installed yet (Will fix in future)_
 
 # Linux - Generic
